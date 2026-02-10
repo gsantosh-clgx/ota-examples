@@ -162,6 +162,8 @@ pytest -v
 - requests==2.23.0
 - responses==0.10.14
 
+> **Note:** These versions are specified in the repository's requirements.txt. Consider updating to newer versions as needed for your environment.
+
 ---
 
 ### Python Tavern (BDD)
@@ -222,6 +224,8 @@ pytest -v
 **Dependencies:**
 - pytest==5.4.2
 
+> **Note:** This version is specified in the repository's requirements.txt. Consider updating to newer versions as needed for your environment.
+
 ---
 
 ### Readable Selenium
@@ -247,6 +251,8 @@ mvn clean test
 - Lombok 1.18.12
 - AssertJ 3.15.0
 - JavaFaker 1.0.2
+
+> **Note:** These versions are specified in the repository's pom.xml. Consider updating to newer versions as needed for your environment.
 
 **Prerequisites:**
 - Java 8+
